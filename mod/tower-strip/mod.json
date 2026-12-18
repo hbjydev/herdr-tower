@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "title": "Strip",
+  "focusable": true,
+  "overlay": {
+    "kind": "dialog",
+    "width": 680,
+    "height": 0.82
+  }
+}

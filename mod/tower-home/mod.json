@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Tower home",
+  "focusable": true,
+  "palette": [
+    {
+      "title": "Tower home",
+      "command": "layout.switch",
+      "args": { "name": "tower" },
+      "words": "tower home dashboard projects strips board crew lead activity atc"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "root",
+  "type": "column",
+  "title": "Tower",
+  "titlebar": "none",
+  "traffic_lights": [12, 10],
+  "background": "#141518",
+  "children": [
+    {
+      "id": "tower-bar",
+      "type": "block",
+      "size": { "px": 34 },
+      "window_drag": true,
+      "content": { "mod": "tower-home", "props": { "part": "bar" } }
+    },
+    {
+      "id": "tower-home",
+      "type": "block",
+      "content": { "mod": "tower-home" }
+    }
+  ]
+}
